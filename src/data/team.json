@@ -1,92 +1,126 @@
 {
-    "facultyAdvisor": {
-        "nombre": "Ing. Romy Pérez Moreno", 
-        "puesto": "Faculty Advisor",
-        "fotoPath": "/profiles/pictures/faacultyadvisor-romy.webp", 
-        "linkedin": "https://www.linkedin.com/in/romyperez/" 
-    },
-    "capitan": {
-        "nombre": "Jehoshua Alberto Soto Benavides",
-        "puesto": "Team Captain & Powertrain",
-        "departamento": "Powertrain",
-        "fotoPath": "/profiles/pictures/powertrain-jehoshua.webp",
-        "linkedin": "https://www.linkedin.com/in/jehoshua-alberto-soto-benavides-92146836a/",
-        "integrantes": [
-            {"nombre": "Ángel Rodrigo Sanabria López", "linkedin": "https://www.linkedin.com/in/angel-rodrigo-sanabria-l%C3%B3pez-5535a3402/"},
-            {"nombre": "Gabriel Domínguez Poblano", "linkedin": "https://www.linkedin.com/in/gabriel-dominguez-poblano-1ba44a413/"}
-        ]
-    },
-    "lideres": [
-        {
-            "id": "project",
-            "departamento": "Project",
-            "nombre": "Ximena Janeth Baeza Angeles ",
-            "fotoPath": "/profiles/pictures/project-ximena.webp",
-            "linkedin": "https://www.linkedin.com/in/ximena-janeth-baeza-angeles-56670536a/",
-            "integrantes": [
-                {"nombre": "Claudio Israel Nuñez Rodriguez", "linkedin": "https://www.linkedin.com/in/claudio-israel-nu%C3%B1ez-rodriguez-70058b359/"}
-            ]
-        },
-
-        {
-            "id": "marketing",
-            "departamento": "Marketing",
-            "nombre": "Esmeralda Apolinar Viscaya",
-            "fotoPath": "/profiles/pictures/marketing-esmeralda.webp",
-            "linkedin": "https://www.linkedin.com/in/esmeralda-apolinar-3782223a9/",
-            "integrantes": [
-                
-            ]
-        },
-        
-        {
-            "id": "dynamics",
-            "departamento": "Dynamics",
-            "nombre": "Diego Nathanael Velazquez Soto",
-            "fotoPath": "/profiles/pictures/dynamics-diego.webp",
-            "linkedin": "https://www.linkedin.com/in/diego-nathanael-velazquez-soto-a86002348/",
-            "integrantes": [
-                {"nombre": "César Gael García Aguilar", "linkedin": "https://www.linkedin.com/in/cesar-gael-garcia-aguilar-380b242aa/"},
-                {"nombre": "Rodrigo Jiménez Cerón", "linkedin": "https://www.linkedin.com/in/rodrigo-jim%C3%A9nez-cer%C3%B3n-229a75436/"}
-            ]
-        },
-
-        {
-            "id": "electronics",
-            "departamento": "Electronics",
-            "nombre": "Andrés Montiel Albañil",
-            "fotoPath": "/profiles/pictures/electronics-andres.webp",
-            "linkedin": "https://www.linkedin.com/in/andres-montiel-alba%C3%B1il-6218bb340/",
-            "integrantes": [
-                {"nombre": "Martín Elías Velázquez Benítez", "linkedin": "https://www.linkedin.com/in/elias-v-b-852ba3307/"},
-                {"nombre": "Oswaldo Omar García Bernal", "linkedin": "https://www.linkedin.com/in/oswaldo-omar-garcia-bernal-339579435/"},
-                {"nombre": "Rafael Palacios Valdéz", "linkedin": "https://www.linkedin.com/in/rafael-palacios-valdez-3b4232369/"},
-                {"nombre": "Alejandro Ramírez Martínez", "linkedin": "https://www.linkedin.com/in/lexrammart/"}
-            ]
-        },
-
-        {
-            "id":  "aerodynamics",
-            "departamento": "Aerodynamics",
-            "nombre": "Aldo Ricardo Juárez Arias",
-            "fotoPath": "/profiles/pictures/aerodynamics-aldo.webp",
-            "linkedin": "https://www.linkedin.com/in/aldo-ricardo-ju%C3%A1rez-arias-7357801bb/",
-            "integrantes": [
-                {"nombre": "Irving Lorenzo Galindo", "linkedin": "https://www.linkedin.com/in/irving-lorenzo-galindo-4b2314296/"},
-                {"nombre": "Ian Arturo Kaled Berdeja Cabañas", "linkedin": "https://www.linkedin.com/in/ian-berdeja-caba%C3%B1as-5268a6432/"}
-            ]
-        },
-
-        {
-            "id": "chassis",
-            "departamento": "Chassis",
-            "nombre": "Alan Olivares González",
-            "fotoPath": "/profiles/pictures/chassis-alan.webp",
-            "linkedin": "https://www.linkedin.com/in/alan-olivares-gonz%C3%A1lez-51346a377/",
-            "integrantes": [
-                {"nombre": "Marco Antonio Salgado Ramírez", "linkedin": "https://www.linkedin.com/in/marco-salgado-a55475429/"}
-                
-            ]
-        }
+  "facultyAdvisor": {
+    "nombre": "Ing. Romy Pérez Moreno",
+    "puesto": "Faculty Advisor",
+    "fotoPath": "/profiles/pictures/faacultyadvisor-romy.webp",
+    "linkedin": "https://www.linkedin.com/in/romyperez/"
+  },
+  "capitan": {
+    "nombre": "Jehoshua Alberto Soto Benavides",
+    "puesto": "Captain & Powertrain Lead",
+    "departamento": "Powertrain",
+    "fotoPath": "/profiles/pictures/powertrain-jehoshua.webp",
+    "linkedin": "https://www.linkedin.com/in/jehoshua-alberto-soto-benavides-92146836a/",
+    "integrantes": [
+      {
+        "nombre": "Ángel Rodrigo Sanabria López",
+        "linkedin": "https://www.linkedin.com/in/angel-rodrigo-sanabria-l%C3%B3pez-5535a3402/"
+      },
+      {
+        "nombre": "Gabriel Domínguez Poblano",
+        "linkedin": "https://www.linkedin.com/in/gabriel-dominguez-poblano-1ba44a413/"
+      }
     ]
+  },
+  "lideres": [
+    {
+      "id": "electronics",
+      "departamento": "Electronics",
+      "subcapitan": true,
+      "nombre": "Andrés Montiel Albañil",
+      "fotoPath": "/profiles/pictures/electronics-andres.webp",
+      "linkedin": "https://www.linkedin.com/in/andres-montiel-alba%C3%B1il-6218bb340/",
+      "integrantes": [
+        {
+          "nombre": "Martín Elías Velázquez Benítez",
+          "linkedin": "https://www.linkedin.com/in/elias-v-b-852ba3307/"
+        },
+        {
+          "nombre": "Oswaldo Omar García Bernal",
+          "linkedin": "https://www.linkedin.com/in/oswaldo-omar-garcia-bernal-339579435/"
+        },
+        {
+          "nombre": "Rafael Palacios Valdéz",
+          "linkedin": "https://www.linkedin.com/in/rafael-palacios-valdez-3b4232369/"
+        },
+        {
+          "nombre": "Alejandro Ramírez Martínez",
+          "linkedin": "https://www.linkedin.com/in/lexrammart/"
+        }
+      ]
+    },
+
+    {
+      "id": "marketing",
+      "departamento": "Ergonomics",
+      "nombre": "Esmeralda Apolinar Viscaya",
+      "fotoPath": "/profiles/pictures/marketing-esmeralda.webp",
+      "linkedin": "https://www.linkedin.com/in/esmeralda-apolinar-3782223a9/",
+      "integrantes": []
+    },
+
+    {
+      "id": "project",
+      "departamento": "Project",
+      "nombre": "Ximena Janeth Baeza Angeles ",
+      "fotoPath": "/profiles/pictures/project-ximena.webp",
+      "linkedin": "https://www.linkedin.com/in/ximena-janeth-baeza-angeles-56670536a/",
+      "integrantes": [
+        {
+          "nombre": "Claudio Israel Nuñez Rodriguez",
+          "linkedin": "https://www.linkedin.com/in/claudio-israel-nu%C3%B1ez-rodriguez-70058b359/"
+        }
+      ]
+    },
+
+    {
+      "id": "dynamics",
+      "departamento": "Dynamics",
+      "nombre": "Diego Nathanael Velazquez Soto",
+      "fotoPath": "/profiles/pictures/dynamics-diego.webp",
+      "linkedin": "https://www.linkedin.com/in/diego-nathanael-velazquez-soto-a86002348/",
+      "integrantes": [
+        {
+          "nombre": "César Gael García Aguilar",
+          "linkedin": "https://www.linkedin.com/in/cesar-gael-garcia-aguilar-380b242aa/"
+        },
+        {
+          "nombre": "Rodrigo Jiménez Cerón",
+          "linkedin": "https://www.linkedin.com/in/rodrigo-jim%C3%A9nez-cer%C3%B3n-229a75436/"
+        }
+      ]
+    },
+
+    {
+      "id": "aerodynamics",
+      "departamento": "Aerodynamics",
+      "nombre": "Aldo Ricardo Juárez Arias",
+      "fotoPath": "/profiles/pictures/aerodynamics-aldo.webp",
+      "linkedin": "https://www.linkedin.com/in/aldo-ricardo-ju%C3%A1rez-arias-7357801bb/",
+      "integrantes": [
+        {
+          "nombre": "Irving Lorenzo Galindo",
+          "linkedin": "https://www.linkedin.com/in/irving-lorenzo-galindo-4b2314296/"
+        },
+        {
+          "nombre": "Ian Arturo Kaled Berdeja Cabañas",
+          "linkedin": "https://www.linkedin.com/in/ian-berdeja-caba%C3%B1as-5268a6432/"
+        }
+      ]
+    },
+
+    {
+      "id": "chassis",
+      "departamento": "Chassis",
+      "nombre": "Alan Olivares González",
+      "fotoPath": "/profiles/pictures/chassis-alan.webp",
+      "linkedin": "https://www.linkedin.com/in/alan-olivares-gonz%C3%A1lez-51346a377/",
+      "integrantes": [
+        {
+          "nombre": "Marco Antonio Salgado Ramírez",
+          "linkedin": "https://www.linkedin.com/in/marco-salgado-a55475429/"
+        }
+      ]
+    }
+  ]
 }

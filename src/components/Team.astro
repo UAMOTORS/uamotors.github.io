@@ -6,6 +6,11 @@ import { getLangFromUrl, useTranslations } from "../i18n/utils";
 
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang); 
+
+const getLeadTitle = (lider: {departamento: string; subcapitan?: boolean}) => 
+  lider.subcapitan 
+    ? `Co-Captain & ${lider.departamento} Lead`
+    : `${lider.departamento} Lead`;
 ---
 
 <section class="flex flex-col items-center gap-8 mt-4 w-full px-2 md:px-0">
@@ -82,13 +87,6 @@ const t = useTranslations(lang);
           <LinkedinIcon class="w-5 h-5" />
           LinkedIn
         </a>
-        {/* Butón con duplicado del archivo .astro */}
-        {/* <button
-          onclick="toggleDepto('depto-capitan', this, 'Departamento', 'Cerrar')"
-          class="kanit-regular px-4 py-1.5 rounded-full border border-space-red dark:border-space-yellow text-space-red dark:text-space-yellow hover:bg-space-red hover:text-white dark:hover:bg-space-yellow dark:hover:text-black transition-all duration-300 text-sm md:text-base"
-        >
-          Departamento
-        </button> */}
 
         {/* Botón con soporte i18n */}
         {
@@ -141,7 +139,8 @@ const t = useTranslations(lang);
 
 
           <p class="kanit-regular text-space-red dark:text-space-yellow uppercase tracking-widest text-sm text-center mb-4 -translate-y-1">
-            {t("team.lead")} {lider.departamento}
+            {/* {lider.departamento} {t("team.lead")} */}
+            {getLeadTitle(lider)}
           </p>
           
           <div class="flex items-center gap-4 mb-6">
