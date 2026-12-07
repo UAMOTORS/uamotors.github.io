@@ -1,0 +1,81 @@
+name: "🐛 Reporte de Error / Bug"
+description: "Algo no funciona o se ve roto en el sitio web."
+title: "[BUG] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Reporta cualquier error visual o funcional en el sitio web.
+
+  - type: dropdown
+    id: pagina
+    attributes:
+      label: "¿En qué página ocurrió?"
+      options:
+        - Inicio
+        - Nosotros
+        - Proyecto
+        - Logros
+        - Nuestros Aliados
+        - Contacto
+        - Aviso de Privacidad
+        - Navegación / Footer / General
+        - Otra
+    validations:
+      required: true
+
+  - type: textarea
+    id: descripcion
+    attributes:
+      label: "¿Qué está fallando?"
+      description: "Cuéntanos brevemente qué pasó y qué esperabas que pasara."
+      placeholder: "Ej. En la página de Nosotros, el botón de LinkedIn no abre el enlace."
+    validations:
+      required: true
+
+  - type: textarea
+    id: pasos
+    attributes:
+      label: "¿Cómo podemos verlo o reproducirlo? (Opcional)"
+      placeholder: |
+        1. Entrar a la página...
+        2. Hacer clic en...
+    validations:
+      required: false
+
+  - type: dropdown
+    id: dispositivo
+    attributes:
+      label: "¿En qué dispositivo lo viste?"
+      options:
+        - Computadora (Escritorio)
+        - Celular (Móvil)
+        - Tablet
+        - En varios dispositivos
+    validations:
+      required: true
+
+  - type: input
+    id: navegador
+    attributes:
+      label: "Navegador y sistema (Opcional)"
+      placeholder: "Ej. Chrome en Windows, Safari en iPhone"
+    validations:
+      required: false
+
+  - type: textarea
+    id: evidencia
+    attributes:
+      label: "Capturas de pantalla o enlace (Opcional)"
+      description: "Puedes arrastrar y soltar imágenes o videos cortos aquí mismo."
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: verificacion
+    attributes:
+      label: "Verificación rápida"
+      options:
+        - label: "Revisé brevemente los issues abiertos para evitar duplicados."
+          required: true
