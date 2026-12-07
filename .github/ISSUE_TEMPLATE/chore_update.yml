@@ -34,7 +34,8 @@ body:
         - Contacto
         - Aviso de Privacidad
         - Navegación / Footer / General
-        - Configuración del repositorio / Otro
+        - Configuración del repositorio
+        - Otro
     validations:
       required: true
 
@@ -42,7 +43,7 @@ body:
     id: descripcion
     attributes:
       label: "¿Qué se necesita actualizar?"
-      description: "Describe de manera general qué información, recurso o configuración debe cambiar."
+      description: "Describe qué información, recurso o configuración debe cambiar. Si elegiste 'Otro', indica aquí a qué sección o archivo te refieres."
       placeholder: "Ej. Actualizar los roles recientes en la sección de Equipo de la página Nosotros."
     validations:
       required: true
