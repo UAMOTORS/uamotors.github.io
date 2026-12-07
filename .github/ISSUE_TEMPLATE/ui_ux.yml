@@ -25,17 +25,32 @@ body:
       required: true
 
   - type: dropdown
-    id: vistas
+    id: tipo
     attributes:
-      label: "¿Dónde se nota o aplica el ajuste?"
+      label: "Tipo de ajuste visual"
       options:
-        - Celular (Móvil)
-        - Computadora (Escritorio)
-        - Escritorio y Móvil
-        - Modo Oscuro / Claro
-        - Todo el diseño
+        - Diseño / Distribución y espaciados
+        - Responsividad (móvil / tablet)
+        - Colores / Modo claro y oscuro
+        - Tipografía / Legibilidad
+        - Animaciones / Interacción
+        - Otro
     validations:
       required: true
+
+  - type: checkboxes
+    id: contexto
+    attributes:
+      label: "¿En qué vistas o temas aplica? (Opcional)"
+      options:
+        - label: "Escritorio"
+          required: false
+        - label: "Móvil / Tablet"
+          required: false
+        - label: "Modo claro"
+          required: false
+        - label: "Modo oscuro"
+          required: false
 
   - type: textarea
     id: descripcion
@@ -48,7 +63,7 @@ body:
   - type: textarea
     id: referencias
     attributes:
-      label: "Capturas, Figma o referencias (Opcional)"
+      label: "Capturas de pantalla, bocetos o referencias (Opcional)"
       description: "Arrastra aquí capturas del estado actual o referencias visuales si tienes."
     validations:
       required: false
