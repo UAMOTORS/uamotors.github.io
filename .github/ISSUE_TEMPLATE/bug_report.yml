@@ -25,11 +25,20 @@ body:
     validations:
       required: true
 
+  - type: input
+    id: url
+    attributes:
+      label: "Enlace / URL exacta (Opcional)"
+      description: "Indica la ruta o enlace si elegiste 'Otra' o quieres ubicar el error más rápido."
+      placeholder: "Ej. https://uamotors.github.io/nosotros"
+    validations:
+      required: false
+
   - type: textarea
     id: descripcion
     attributes:
       label: "¿Qué está fallando?"
-      description: "Cuéntanos brevemente qué pasó y qué esperabas que pasara."
+      description: "Describe brevemente qué pasó y qué esperabas que pasara."
       placeholder: "Ej. En la página de Nosotros, el botón de LinkedIn no abre el enlace."
     validations:
       required: true
@@ -37,7 +46,7 @@ body:
   - type: textarea
     id: pasos
     attributes:
-      label: "¿Cómo podemos verlo o reproducirlo? (Opcional)"
+      label: "¿Cómo podemos reproducirlo? (Opcional)"
       placeholder: |
         1. Entrar a la página...
         2. Hacer clic en...
@@ -56,19 +65,50 @@ body:
     validations:
       required: true
 
-  - type: input
+  - type: dropdown
     id: navegador
     attributes:
-      label: "Navegador y sistema (Opcional)"
-      placeholder: "Ej. Chrome en Windows, Safari en iPhone"
+      label: "Navegador"
+      options:
+        - Chrome
+        - Safari
+        - Firefox
+        - Edge
+        - Brave
+        - Sucedió en varios
+        - Otro
+    validations:
+      required: true
+
+  - type: dropdown
+    id: sistema
+    attributes:
+      label: "Sistema Operativo"
+      options:
+        - Windows
+        - macOS
+        - iOS
+        - Android
+        - Linux
+        - Sucedió en varios
+        - Otro
+    validations:
+      required: true
+
+  - type: input
+    id: entorno_otro
+    attributes:
+      label: "Otro navegador o sistema (Opcional)"
+      description: "Complétalo solo si elegiste 'Otro' en navegador o sistema operativo."
+      placeholder: "Ej. Opera en Windows 11"
     validations:
       required: false
 
   - type: textarea
-    id: evidencia
+    id: capturas
     attributes:
-      label: "Capturas de pantalla o enlace (Opcional)"
-      description: "Puedes arrastrar y soltar imágenes o videos cortos aquí mismo."
+      label: "Capturas de pantalla o video (Opcional)"
+      description: "Puedes arrastrar y soltar imágenes o videos cortos aquí."
     validations:
       required: false
 
