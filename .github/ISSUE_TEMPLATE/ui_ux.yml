@@ -1,0 +1,54 @@
+name: "🎨 Mejora Visual / Diseño (UI/UX)"
+description: "Ajustes de diseño, estilos, modo claro/oscuro, espaciados o vista en celular."
+title: "[UI/UX] "
+labels: ["ui/ux"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ajustes de diseño, estilos, modo claro/oscuro o responsividad en secciones existentes.
+
+  - type: dropdown
+    id: pagina
+    attributes:
+      label: "¿Qué página o componente se quiere mejorar?"
+      options:
+        - Inicio
+        - Nosotros
+        - Proyecto
+        - Logros
+        - Nuestros Aliados
+        - Contacto
+        - Navegación / Footer
+        - General / Varias páginas
+    validations:
+      required: true
+
+  - type: dropdown
+    id: vistas
+    attributes:
+      label: "¿Dónde se nota o aplica el ajuste?"
+      options:
+        - Celular (Móvil)
+        - Computadora (Escritorio)
+        - Escritorio y Móvil
+        - Modo Oscuro / Claro
+        - Todo el diseño
+    validations:
+      required: true
+
+  - type: textarea
+    id: descripcion
+    attributes:
+      label: "¿Qué mejora visual propones?"
+      placeholder: "Ej. Mejorar el espaciado de las tarjetas en móvil para que no se encimen los textos."
+    validations:
+      required: true
+
+  - type: textarea
+    id: referencias
+    attributes:
+      label: "Capturas, Figma o referencias (Opcional)"
+      description: "Arrastra aquí capturas del estado actual o referencias visuales si tienes."
+    validations:
+      required: false

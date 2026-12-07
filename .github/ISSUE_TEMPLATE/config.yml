@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "🌐 Ver sitio web en vivo"
+    url: https://uamotors.github.io
+    about: Revisa el estado actual del sitio antes de reportar un error o solicitar un cambio.
+  - name: "📖 Guía de Contribución"
+    url: https://github.com/UAMOTORS/uamotors.github.io/blob/main/CONTRIBUTING.md
+    about: Consulta cómo levantar el proyecto en local, la estructura de archivos y el flujo de trabajo.
