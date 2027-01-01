@@ -188,8 +188,9 @@ const t = useTranslations(lang);
       class="flex flex-col gap-1 items-center justify-center text-balance opacity-80 text-center"
     >
       <span
-        >&copy; {`${currentYear} ${siteConfig.title}`}.
-        {t("footer.rights")}</span
+        >&copy; <span id="footer-year">{currentYear}</span>{" "}{
+          siteConfig.title
+        }. {t("footer.rights")}</span
       >
       <span class="text-xs opacity-75 mt-1">
         {t("footer.developedBy")}
@@ -232,3 +233,21 @@ const t = useTranslations(lang);
     border-radius: 0 !important;
   }
 </style>
+
+<script>
+  function updateFooterYear() {
+    const yearEl = document.getElementById("footer-year");
+    if (!yearEl) return;
+
+    const buildYear = Number.parseInt(yearEl.textContent ?? "", 10);
+    const clientYear = new Date().getFullYear();
+    const displayYear = Number.isNaN(buildYear)
+      ? clientYear
+      : Math.max(buildYear, clientYear);
+
+    yearEl.textContent = String(displayYear);
+  }
+
+  updateFooterYear();
+  document.addEventListener("astro:page-load", updateFooterYear);
+</script>
